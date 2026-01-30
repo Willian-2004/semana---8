@@ -1,0 +1,23 @@
+/* Estilo personalizado para la tabla */
+.custom-table {
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Efecto suave para el carrusel */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Personalización del pie de página */
+footer a {
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    opacity: 0.7;
+}
